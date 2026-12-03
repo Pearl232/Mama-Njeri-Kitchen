@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mama Njeri's Kitchen serves authentic Kenyan food in Westlands, Nairobi.">
+  <title>Mama Njeri's Kitchen | Authentic Kenyan Food</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Mama Njeri's <span>Kitchen</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">&#9776;</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#reservation" class="nav-btn">Reserve</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-text">
+      <p class="tagline">Karibu sana! Westlands, Nairobi</p>
+      <h1>The Real Kenyan Food</h1>
+      <p>Nyama choma straight off the charcoal grill, soft chapati, pilau and ugali the way your mum makes it. Fresh ingredients, big portions and a warm welcome every time.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn">See the Menu</a>
+        <a href="#reservation" class="btn btn-light">Reserve a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="about-img">
+        <img src="../images/about.jpg" alt="Tea being brewed in a kitchen">
+      </div>
+      <div class="about-text">
+        <p class="subtitle">Our Story</p>
+        <h2>Cooking with love since 2012</h2>
+        <p>Mama Njeri's Kitchen started as a small food kiosk in Westlands where Mama Njeri sold chai, mandazi and lunch to people working nearby. Her food became so popular that the queue went round the corner, so in 2012 the family opened a proper restaurant.</p>
+        <p>We still cook the same way today. Our vegetables come fresh from the market every morning, our meat is grilled over real charcoal and our recipes come from Mama's own kitchen in Nyeri.</p>
+        <div class="about-stats">
+          <div><h3>12+</h3><p>Years serving</p></div>
+          <div><h3>30+</h3><p>Dishes on the menu</p></div>
+          <div><h3>500+</h3><p>Events catered</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light" id="services">
+    <div class="container">
+      <div class="section-title">
+        <p class="subtitle">What We Offer</p>
+        <h2>Our Services</h2>
+      </div>
+      <div class="services">
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Dine-In</h3>
+          <p>Enjoy your meal in our comfortable dining area or outside on the garden terrace.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-motorcycle"></i></div>
+          <h3>Delivery</h3>
+          <p>Order by phone or WhatsApp and we deliver hot food around Westlands and nearby areas.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+          <h3>Catering</h3>
+          <p>We cater for weddings, ruracio, birthdays and office events of up to 500 guests.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-bag-shopping"></i></div>
+          <h3>Takeaway</h3>
+          <p>In a hurry? Call ahead and your food will be packed and ready when you arrive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-title">
+        <p class="subtitle">Freshly Prepared</p>
+        <h2>Our Menu</h2>
+        <p>All prices are in Kenya Shillings and include VAT.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="food">Food</button>
+        <button class="tab-btn" data-tab="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-content active" id="food">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <img src="../images/offer.jpg" alt="Nyama choma on the grill">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Nyama Choma</h3><span class="price">KSh 900</span></div>
+              <p>Half a kilo of grilled goat meat served with kachumbari and ugali.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <img src="../images/pilau.jpg" alt="Pilau with samosa and kachumbari">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Beef Pilau</h3><span class="price">KSh 500</span></div>
+              <p>Spiced rice cooked with beef, served with kachumbari and a samosa.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <img src="../images/tilapia.jpg" alt="Fried tilapia with ugali and sukuma wiki">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Fried Tilapia</h3><span class="price">KSh 800</span></div>
+              <p>Whole fish from Lake Victoria with ugali, sukuma wiki and kachumbari.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <img src="../images/beef-fry.jpg" alt="Fried steak with ugali and sukuma wiki">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Beef Fry &amp; Ugali</h3><span class="price">KSh 450</span></div>
+              <p>Tender beef fried with onions and dhania, with ugali and greens.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <img src="../images/githeri.jpg" alt="A bowl of githeri">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Githeri</h3><span class="price">KSh 250</span></div>
+              <p>Maize and beans slow cooked with potatoes and carrots. Vegetarian.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <img src="../images/chapati.jpg" alt="Two chapatis">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Chapati &amp; Beans</h3><span class="price">KSh 280</span></div>
+              <p>Two soft layered chapatis with a rich bean stew. Vegetarian.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <img src="../images/ugali-spinach.jpg" alt="Ugali with spinach and stew">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Ugali &amp; Spinach</h3><span class="price">KSh 300</span></div>
+              <p>Ugali served with spinach and your choice of beef or chicken stew.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <img src="../images/mandazi.jpg" alt="Mandazi">
+            <div class="menu-info">
+              <div class="menu-top"><h3>Mandazi (4 pcs)</h3><span class="price">KSh 100</span></div>
+              <p>Freshly fried, lightly sweet and perfect with a cup of chai.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content" id="drinks">
+        <div class="drinks">
+          <div class="drinks-list">
+            <h3>Hot Drinks</h3>
+            <ul>
+              <li><span>Kenyan Chai</span><span>KSh 80</span></li>
+              <li><span>Ginger Tea</span><span>KSh 100</span></li>
+              <li><span>Black Coffee</span><span>KSh 120</span></li>
+              <li><span>Cappuccino</span><span>KSh 220</span></li>
+              <li><span>Hot Chocolate</span><span>KSh 200</span></li>
+            </ul>
+          </div>
+          <div class="drinks-list">
+            <h3>Cold Drinks</h3>
+            <ul>
+              <li><span>Passion Juice</span><span>KSh 150</span></li>
+              <li><span>Mango Juice</span><span>KSh 150</span></li>
+              <li><span>Dawa (lemon, honey &amp; ginger)</span><span>KSh 220</span></li>
+              <li><span>Mala (fermented milk)</span><span>KSh 120</span></li>
+              <li><span>Soda</span><span>KSh 100</span></li>
+              <li><span>Bottled Water</span><span>KSh 80</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hours-section" id="hours">
+    <div class="container hours">
+      <div>
+        <p class="subtitle">Visit Us</p>
+        <h2>Opening Hours</h2>
+        <p>We are open every day for breakfast, lunch and dinner. Last orders are taken 30 minutes before closing time.</p>
+        <p class="status" id="status"></p>
+      </div>
+      <table class="hours-table">
+        <tr data-days="1,2,3,4,5"><td>Monday - Friday</td><td>7:00 AM - 10:00 PM</td></tr>
+        <tr data-days="6"><td>Saturday</td><td>8:00 AM - 11:00 PM</td></tr>
+        <tr data-days="0"><td>Sunday &amp; Public Holidays</td><td>9:00 AM - 9:00 PM</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="section bg-light" id="gallery">
+    <div class="container">
+      <div class="section-title">
+        <p class="subtitle">From Our Kitchen</p>
+        <h2>Gallery</h2>
+        <p>Click on any picture to view it larger.</p>
+      </div>
+      <div class="gallery">
+        <img src="../images/tilapia.jpg" alt="Fried tilapia, ugali and sukuma wiki">
+        <img src="../images/pilau.jpg" alt="Pilau, samosa and kachumbari">
+        <img src="../images/party-platter.jpg" alt="A full plate from one of our catered weddings">
+        <img src="../images/mandazi.jpg" alt="Freshly made mandazi">
+        <img src="../images/chapati.jpg" alt="Warm chapatis">
+        <img src="../images/githeri.jpg" alt="Githeri">
+        <img src="../images/beef-fry.jpg" alt="Beef fry with ugali">
+        <img src="../images/ugali-spinach.jpg" alt="Ugali with spinach">
+      </div>
+    </div>
+    <div class="lightbox" id="lightbox">
+      <span class="close" id="closeBtn">&times;</span>
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxText"></p>
+    </div>
+  </section>
+
+  <section class="section offers-section" id="offers">
+    <div class="container">
+      <div class="section-title">
+        <p class="subtitle">Save More</p>
+        <h2>Special Offers</h2>
+      </div>
+      <div class="offers">
+        <div class="offer-card big">
+          <img src="../images/party-platter.jpg" alt="Family platter">
+          <div class="offer-info">
+            <span class="badge">Weekends</span>
+            <h3>Weekend Family Feast</h3>
+            <p>Nyama choma, pilau, chapati, kachumbari and four sodas. Enough for a family of four.</p>
+            <p class="offer-price">KSh 2,000 <del>KSh 2,600</del></p>
+            <a href="#reservation" class="btn">Reserve Now</a>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="offer-info">
+            <span class="badge">Mon - Fri</span>
+            <h3>Early Bird Breakfast</h3>
+            <p>Order any breakfast before 9:00 AM and get a free cup of Kenyan chai.</p>
+            <p class="offer-price">Free Chai</p>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="offer-info">
+            <span class="badge">Every Friday</span>
+            <h3>Choma Friday</h3>
+            <p>Get 15% off all nyama choma orders after 5:00 PM. Come with your friends!</p>
+            <p class="offer-price">15% Off</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reservation">
+    <div class="container reservation">
+      <div class="reservation-text">
+        <p class="subtitle">Book a Table</p>
+        <h2>Make a Reservation</h2>
+        <p>Fill in the form to book your table. We will call or email you to confirm your booking.</p>
+        <ul>
+          <li>Bookings are taken from 8:00 AM to 9:00 PM</li>
+          <li>We hold your table for 15 minutes</li>
+          <li>For groups of more than 30 people, please call us</li>
+        </ul>
+      </div>
+
+      <form id="reservationForm" action="../php/reserve.php" method="post" novalidate>
+        <div class="message" id="formMessage"></div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Wanjiru Kamau">
+            <small class="error"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com">
+            <small class="error"></small>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="0712 345 678">
+            <small class="error"></small>
+          </div>
+          <div class="form-group">
+            <label for="guests">Number of Guests *</label>
+            <input type="number" id="guests" name="guests" min="1" max="30" value="2">
+            <small class="error"></small>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date *</label>
+            <input type="date" id="date" name="date">
+            <small class="error"></small>
+          </div>
+          <div class="form-group">
+            <label for="time">Time *</label>
+            <input type="time" id="time" name="time" min="08:00" max="21:00">
+            <small class="error"></small>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="meal">Preferred Meal</label>
+          <select id="meal" name="meal">
+            <option value="">Select a meal (optional)</option>
+            <option>Nyama Choma</option>
+            <option>Beef Pilau</option>
+            <option>Fried Tilapia</option>
+            <option>Weekend Family Feast</option>
+            <option>Other</option>
+          </select>
+          <small class="error"></small>
+        </div>
+        <div class="form-group">
+          <label for="requests">Special Requests</label>
+          <textarea id="requests" name="requests" rows="4" placeholder="E.g. birthday, allergies, seating outside"></textarea>
+          <small class="error"></small>
+        </div>
+        <button type="submit" class="btn btn-full" id="submitBtn">Submit Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-title">
+        <p class="subtitle">Reviews</p>
+        <h2>Happy Customers</h2>
+      </div>
+      <div class="slider">
+        <div class="slide active">
+          <i class="fa-solid fa-quote-left quote"></i>
+          <p>"The nyama choma is so good and the kachumbari is always fresh. It really feels like eating at home."</p>
+          <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <h4>Kevin Mwangi</h4>
+          <span>Parklands</span>
+        </div>
+        <div class="slide">
+          <i class="fa-solid fa-quote-left quote"></i>
+          <p>"They catered our ruracio for almost 200 guests. The food came on time and everyone loved the pilau."</p>
+          <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <h4>Njambi Wairimu</h4>
+          <span>Kiambu</span>
+        </div>
+        <div class="slide">
+          <i class="fa-solid fa-quote-left quote"></i>
+          <p>"I come every Saturday for chai and mandazi. Friendly staff, clean place and the prices are fair."</p>
+          <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+          <h4>Hassan Ali</h4>
+          <span>Westlands</span>
+        </div>
+        <div class="slide">
+          <i class="fa-solid fa-quote-left quote"></i>
+          <p>"Best githeri in town and the delivery was fast. My whole office orders lunch from here on Fridays now."</p>
+          <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <h4>Faith Achieng</h4>
+          <span>Kilimani</span>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevSlide" aria-label="Previous review"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="slider-btn" id="nextSlide" aria-label="Next review"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <p class="subtitle">Get in Touch</p>
+        <h2>Contact Us</h2>
+      </div>
+      <div class="contact">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><h4>Address</h4><p>Woodvale Grove, Westlands, Nairobi</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div><h4>Phone / WhatsApp</h4><p><a href="tel:+254712345678">0712 345 678</a></p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div><h4>Email</h4><p><a href="mailto:info@mamanjeriskitchen.co.ke">info@mamanjeriskitchen.co.ke</a></p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-instagram"></i>
+            <div><h4>Social Media</h4><p>Facebook, Instagram &amp; TikTok: @mamanjeriskitchen</p></div>
+          </div>
+        </div>
+        <div class="map">
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=36.8000%2C-1.2700%2C36.8160%2C-1.2580&amp;layer=mapnik&amp;marker=-1.2645%2C36.8070" title="Map of Westlands, Nairobi" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">Mama Njeri's <span>Kitchen</span></a>
+        <p>Home-style Kenyan cooking in the heart of Westlands since 2012.</p>
+        <div class="socials"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a><a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <p>Mon - Fri: 7 AM - 10 PM</p>
+        <p>Saturday: 8 AM - 11 PM</p>
+        <p>Sunday: 9 AM - 9 PM</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Mama Njeri's Kitchen. All rights reserved. | <a href="../images/CREDITS.md">Photo credits</a></p>
+  </footer>
+
+  <script src="../javascript/script.js"></script>
+</body>
+</html>
